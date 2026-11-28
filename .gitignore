@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+program/loads.json
+logs/
+CLAUDE.md
+CLAUDE.local.md
+.venv/
