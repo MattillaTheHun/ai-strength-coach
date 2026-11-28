@@ -2,6 +2,8 @@
 
 **An AI agent that acts as my personal trainer. It writes my program into my workout app, reads what I actually lifted, and adjusts every weight for next week, so I walk into the gym with zero decisions to make.**
 
+![How the AI coach works: a weekly loop of lift, read, decide, update](media/how_it_works.png)
+
 ## The problem
 
 I know how to train. What I don't do reliably is the bookkeeping: deciding today's weights, noticing when a lift has stalled, and keeping a plan current when life gets busy. My results have always tracked how consistently I log, so I built a coach that does the bookkeeping for me.
